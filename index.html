@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>بطاقات التحديات</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>🎴 بطاقات التحديات</h1>
+
+    <p>اختر القسم ثم اسحب بطاقة</p>
+
+    <select id="category">
+
+        <option value="funny">😂 مضحكة</option>
+        <option value="truth">🤔 صراحة</option>
+        <option value="dare">🔥 تحديات</option>
+        <option value="friends">👭 أصدقاء</option>
+        <option value="party">🎉 حفلات</option>
+        <option value="sport">💪 رياضية</option>
+
+    </select>
+
+    <div id="card" class="card">
+
+        <div id="challengeText">
+
+            اضغط على زر اسحب بطاقة
+
+        </div>
+
+    </div>
+
+    <button id="drawButton">
+        🎲 اسحب بطاقة
+    </button>
+
+    <div class="buttons">
+
+        <button onclick="completeChallenge()">
+            ✔ تم التنفيذ
+        </button>
+
+        <button onclick="skipChallenge()">
+            ⏭ تخطي
+        </button>
+
+    </div>
+
+    <p id="counter">
+        🏆 عدد التحديات المنجزة: 0
+    </p>
+
+</div>
+
+<script src="challenges.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>
